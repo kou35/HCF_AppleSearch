@@ -1,0 +1,93 @@
+{
+  "source_file": "/root/project/video-retrieval/data/audio/重磅！百姓榨不出油了，新的问题开始暴露，9月经济即将大变化！！.m4a",
+  "full_text": "Hello word, 这里是阿里巴巴语音实验室。",
+  "duration_ms": 3720,
+  "word_count": 14,
+  "words": [
+    {
+      "text": "Hello ",
+      "start_time": 100,
+      "end_time": 596,
+      "punctuation": ""
+    },
+    {
+      "text": "word",
+      "start_time": 596,
+      "end_time": 844,
+      "punctuation": ", "
+    },
+    {
+      "text": "这",
+      "start_time": 844,
+      "end_time": 1092,
+      "punctuation": ""
+    },
+    {
+      "text": "里",
+      "start_time": 1092,
+      "end_time": 1340,
+      "punctuation": ""
+    },
+    {
+      "text": "是",
+      "start_time": 1340,
+      "end_time": 1588,
+      "punctuation": ""
+    },
+    {
+      "text": "阿",
+      "start_time": 1588,
+      "end_time": 1836,
+      "punctuation": ""
+    },
+    {
+      "text": "里",
+      "start_time": 1836,
+      "end_time": 2084,
+      "punctuation": ""
+    },
+    {
+      "text": "巴",
+      "start_time": 2084,
+      "end_time": 2332,
+      "punctuation": ""
+    },
+    {
+      "text": "巴",
+      "start_time": 2332,
+      "end_time": 2580,
+      "punctuation": ""
+    },
+    {
+      "text": "语",
+      "start_time": 2580,
+      "end_time": 2828,
+      "punctuation": ""
+    },
+    {
+      "text": "音",
+      "start_time": 2828,
+      "end_time": 3076,
+      "punctuation": ""
+    },
+    {
+      "text": "实",
+      "start_time": 3076,
+      "end_time": 3324,
+      "punctuation": ""
+    },
+    {
+      "text": "验",
+      "start_time": 3324,
+      "end_time": 3572,
+      "punctuation": ""
+    },
+    {
+      "text": "室",
+      "start_time": 3572,
+      "end_time": 3820,
+      "punctuation": "。"
+    }
+  ],
+  "created_at": 1756351821.7847254
+}

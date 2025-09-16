@@ -1,0 +1,39 @@
+# Virtual Environment
+.venv/
+.venv_old/
+venv/
+__pycache__/
+*.pyc
+
+# IDE / Editor specific
+.vscode/
+.idea/
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# Database files
+*.db
+*.db.lock
+milvus_lite.db
+.milvus_lite.db.lock
+
+# Data files
+backend/data/
+data/
+
+# Lock files
+uv.lock
+
+# Python version
+.python-version
+
+
+
+
+
+
+
+
